@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cust_001",
+    "name": "Acme Corp",
+    "email": "billing@acme.example.com",
+    "created_at": "2024-01-15T10:00:00Z",
+    "updated_at": "2024-03-01T12:00:00Z"
+  },
+  {
+    "id": "cust_002",
+    "name": "Beta Industries",
+    "email": "accounts@beta.example.com",
+    "created_at": "2024-02-01T09:00:00Z",
+    "updated_at": "2024-03-10T14:00:00Z"
+  },
+  {
+    "id": "cust_003",
+    "name": "Gamma LLC",
+    "email": "finance@gamma.example.com",
+    "created_at": "2024-02-20T11:00:00Z",
+    "updated_at": "2024-03-12T08:00:00Z"
+  }
+]

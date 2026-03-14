@@ -1,0 +1,25 @@
+{
+  "name": "accounting-integration-service",
+  "version": "1.0.0",
+  "description": "Service that integrates with external accounting API, stores data locally, and exposes receivables and overdue payment insights",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "mock-api": "node mock-api/server.js",
+    "sync": "node src/scripts/sync.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["accounting", "integration", "receivables", "insights"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "sql.js": "^1.10.0"
+  }
+}
